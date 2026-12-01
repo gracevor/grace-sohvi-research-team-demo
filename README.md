@@ -14,7 +14,11 @@ This private personal repository shows how a research team could keep its work c
 | [Discussion guide](studies/first-steps/discussion-guide.md) | A team document that can improve through a pull request |
 | [Fictional P1 notes](studies/first-steps/notes/p1.md) | Observations and exact synthetic quotes, separated from interpretation |
 | [Synthesis](studies/first-steps/synthesis.md) | A small insight with links back to its evidence and honest limits |
-| [Issues](https://github.com/gracevor/grace-sohvi-research-team-demo/issues) | A study hub, an actionable task, and a published fictional insight |
+| [Study Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/1) | A hub connecting the question, materials, and study checklist |
+| [Task Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/2) | A focused document review, ready for a live Copilot change |
+| [Insight Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/3) | A published fictional interpretation with source links and limits |
+| [Private Project board](https://github.com/users/gracevor/projects/1) | The three Issues across Todo, In Progress, and Done |
+| [Writeup Discussion](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions/4) | A place to question the fictional interpretation |
 | [Research workflow](docs/research-workflow.md) | How documents, Issues, Discussions, Projects, and pull requests fit together |
 | [Shared AI context](AGENTS.md) | The team's rules for an AI assistant |
 | [Demo summary skill](.github/skills/research-summary/SKILL.md) | Reusable instructions for summarizing only this synthetic example |
