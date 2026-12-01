@@ -1,60 +1,40 @@
 # Grace and Sohvi research team
 
-### A small research home, built with GitHub
+Our shared home for user research: study plans, notes, synthesis, and the insights that come out of them. Everything lives in one place, with history, so anyone on the team can see what we learned, how we know it, and what happens next.
 
-**Teaching demo for "How to use GitHub as a user researcher." All study details, participants, observations, quotes, and findings here are fictional. No interviews took place.**
+> **About the example study:** "First Steps" is a fictional study we use to show how we work. Its participant (P1), observations, quotes, and findings are made up. No real participant data is stored in this repository.
 
-This private personal repository shows how a research team could keep its work connected, from a question to a decision. It is not a copy of any company's research repository.
+## How we work
 
-## Take a quick tour
-
-| Start here | What it demonstrates |
+| Where | What we use it for |
 |---|---|
-| [First Steps study](studies/first-steps/plan.md) | A research question, a lightweight plan, and a shared home for a study |
-| [Discussion guide](studies/first-steps/discussion-guide.md) | A team document that can improve through a pull request |
-| [Fictional P1 notes](studies/first-steps/notes/p1.md) | Observations and exact synthetic quotes, separated from interpretation |
-| [Synthesis](studies/first-steps/synthesis.md) | A small insight with links back to its evidence and honest limits |
-| [Study Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/1) | A hub connecting the question, materials, and study checklist |
-| [Task Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/2) | A focused document review, ready for a live Copilot change |
-| [Insight Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/3) | A published fictional interpretation with source links and limits |
-| [Private Project board](https://github.com/users/gracevor/projects/1) | The three Issues across Todo, In Progress, and Done |
-| [Writeup Discussion](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions/4) | A place to question the fictional interpretation |
-| [Research workflow](docs/research-workflow.md) | How documents, Issues, Discussions, Projects, and pull requests fit together |
-| [Shared AI context](AGENTS.md) | The team's rules for an AI assistant |
-| [Demo summary skill](.github/skills/research-summary/SKILL.md) | Reusable instructions for summarizing only this synthetic example |
-| [Interview highlights skill](.github/skills/interview-highlights/) | Attributed, unmodified copy of Grace's MIT-licensed shared AI workflow |
-| [Participant-data safety](docs/participant-data-safety.md) | What must stay out of a repository, even when it is private |
+| [Studies](studies/) | One folder per study: plan, discussion guide, notes, and synthesis |
+| [Issues](https://github.com/gracevor/grace-sohvi-research-team-demo/issues) | One Issue per study, tasks along the way, and one Issue per published insight |
+| [Project board](https://github.com/users/gracevor/projects/1) | What's in progress across every study, at a glance |
+| [Discussions](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions) | Questions, debate, and feedback on findings before and after we share them |
+| Pull requests | Proposed changes to shared documents, reviewed before they become the team version |
+| [docs/](docs/) | Our [research workflow](docs/research-workflow.md) and [participant-data safety](docs/participant-data-safety.md) guide |
 
-## Follow one small study journey
+## From question to insight
 
-**Question:** Can a fictional first-time user find their next step in an imaginary research workspace?
+Follow our example study, **First Steps**, which asks whether a first-time user can find their next step in a new workspace.
 
-1. Open the study Issue to see the goal and linked documents.
-2. Read the plan and guide, then inspect the fictional P1 notes.
-3. Follow evidence IDs from the synthesis back to the original notes.
-4. Open the insight Issue to see the finding and its limits.
-5. Use a Discussion to question the interpretation, and a task Issue to track the next action.
+1. **Plan it.** The [study Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/1) links the [plan](studies/first-steps/plan.md) and [discussion guide](studies/first-steps/discussion-guide.md).
+2. **Capture it.** [Session notes](studies/first-steps/notes/p1.md) keep observations and exact quotes separate from interpretation.
+3. **Make sense of it.** The [synthesis](studies/first-steps/synthesis.md) ties every claim back to evidence IDs in the notes, and states its limits.
+4. **Share it.** The [insight Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/3) is the published finding, and the [writeup Discussion](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions/4) is where people question it.
+5. **Act on it.** Follow-ups become [task Issues](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/2) on the board.
 
-A repository is the shared folder with history. An Issue tracks work or a finding. A Project is a board of Issues. A Discussion is a conversation. A pull request proposes a document change so someone can review it before it becomes the shared version.
+New study? Open an Issue with the **Research study** template. Ready to share a finding? Use the **Research insight** template.
 
-## Ready for a live Copilot change
+## Working with AI
 
-The starter guide is intentionally short. During the talk, ask Copilot for a focused improvement to that document and a pull request. The starting repository has no pre-created pull request.
+We keep shared context for AI assistants in the repository, so everyone's assistant follows the same rules.
 
-Example request for the live demo:
+- [AGENTS.md](AGENTS.md) sets our ground rules: stay faithful to the evidence, keep observations separate from interpretation, never invent quotes, and never upload real participant data.
+- [research-summary](.github/skills/research-summary/SKILL.md) drafts an evidence-linked summary from study notes for a human to review.
+- [interview-highlights](.github/skills/interview-highlights/) turns interview recordings and transcripts into highlight reels, notes, and summaries. It's an unmodified copy of Grace's open-source [interview-highlight-reel skill](https://github.com/gracevor/uxr-skills/tree/main/interview-highlight-reel), MIT licensed, Copyright (c) 2026 @gracevor ([license](.github/skills/interview-highlights/LICENSE), [attribution](.github/skills/interview-highlights/ATTRIBUTION.md)).
 
-> In `studies/first-steps/discussion-guide.md`, add one neutral follow-up question after the first-impressions question. Keep it short, preserve the fictional-data notice, and open a pull request so I can review the change.
+## Protecting participants
 
-## Shared AI workflows, without real participant data
-
-The small [research-summary skill](.github/skills/research-summary/SKILL.md) is a teaching example, not an interview-processing pipeline. An assistant can use it to draft an evidence-linked summary of the existing fictional notes. Humans review every interpretation.
-
-The [interview-highlights skill](.github/skills/interview-highlights/) shows a real shared AI workflow a team can keep alongside its research: it turns interview recordings and transcripts into highlight reels, notes, and summaries. It is an unmodified copy of [Grace's public interview-highlight-reel skill](https://github.com/gracevor/uxr-skills/tree/main/interview-highlight-reel), MIT licensed, Copyright (c) 2026 @gracevor (see its [LICENSE](.github/skills/interview-highlights/LICENSE) and [ATTRIBUTION](.github/skills/interview-highlights/ATTRIBUTION.md)). It is not run in this walkthrough, and no recordings or transcripts are stored here.
-
-## Privacy and access
-
-- **Private repository.** A public talk does not require making the repository public.
-- **No one has been invited or granted access as part of setup.** The team name does not imply membership or access.
-- **Synthetic examples only.** No real participant names, recordings, transcripts, contact details, or sensitive information belong here.
-- Private is not the same as approved for research data. Consult your organization's policy and the [safety guide](docs/participant-data-safety.md).
-
+This repository is private, but private isn't the same as approved for research data. We never commit names, contact details, recordings, transcripts, or other identifiable or sensitive participant information. Those stay in the tools our research policy approves. See the [participant-data safety guide](docs/participant-data-safety.md).
