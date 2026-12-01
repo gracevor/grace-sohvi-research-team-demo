@@ -22,6 +22,7 @@ This private personal repository shows how a research team could keep its work c
 | [Research workflow](docs/research-workflow.md) | How documents, Issues, Discussions, Projects, and pull requests fit together |
 | [Shared AI context](AGENTS.md) | The team's rules for an AI assistant |
 | [Demo summary skill](.github/skills/research-summary/SKILL.md) | Reusable instructions for summarizing only this synthetic example |
+| [Interview highlights skill](.github/skills/interview-highlights/) | Attributed, unmodified copy of Grace's MIT-licensed shared AI workflow |
 | [Participant-data safety](docs/participant-data-safety.md) | What must stay out of a repository, even when it is private |
 
 ## Follow one small study journey
@@ -48,7 +49,7 @@ Example request for the live demo:
 
 The small [research-summary skill](.github/skills/research-summary/SKILL.md) is a teaching example, not an interview-processing pipeline. An assistant can use it to draft an evidence-linked summary of the existing fictional notes. Humans review every interpretation.
 
-Optional reference, not part of this demo: [Grace's public interview-highlight-reel skill](https://github.com/gracevor/uxr-skills/tree/main/interview-highlight-reel), published under the [MIT license](https://github.com/gracevor/uxr-skills/blob/main/LICENSE). Its files are not copied here, and it is not run in this walkthrough.
+The [interview-highlights skill](.github/skills/interview-highlights/) shows a real shared AI workflow a team can keep alongside its research: it turns interview recordings and transcripts into highlight reels, notes, and summaries. It is an unmodified copy of [Grace's public interview-highlight-reel skill](https://github.com/gracevor/uxr-skills/tree/main/interview-highlight-reel), MIT licensed, Copyright (c) 2026 @gracevor (see its [LICENSE](.github/skills/interview-highlights/LICENSE) and [ATTRIBUTION](.github/skills/interview-highlights/ATTRIBUTION.md)). It is not run in this walkthrough, and no recordings or transcripts are stored here.
 
 ## Privacy and access
 
