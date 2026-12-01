@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.vtt
+*.srt
