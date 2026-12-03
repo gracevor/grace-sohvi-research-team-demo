@@ -9,7 +9,7 @@
 - Sensitive personal information, customer information, credentials, or internal company material.
 - Links that expose restricted data or contain access tokens.
 
-These rules apply to files, commits, branches, pull requests, comments, Issues, Discussions, Projects, and attachments. A participant code such as P1 does not by itself make real research anonymous.
+These rules apply to files, commits, branches, pull requests, comments, Issues, Discussions, Projects, and attachments. A participant code such as P01 does not by itself make real research anonymous.
 
 ## Use approved systems
 

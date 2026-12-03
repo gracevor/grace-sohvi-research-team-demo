@@ -2,16 +2,19 @@
 
 Our shared home for user research: study plans, notes, synthesis, and the insights that come out of them. Everything lives in one place, with history, so anyone on the team can see what we learned, how we know it, and what happens next.
 
-> **About the example study:** "First Steps" is a fictional study we use to show how we work. Its participant (P1), observations, quotes, and findings are made up. No real participant data is stored in this repository.
+> **About the example study:** "First Steps" is a fictional study we use to show how we work. Its participants (P01 and P02), observations, quotes, and findings are made up. No real participant data is stored in this repository.
 
 ## How we work
 
 | Where | What we use it for |
 |---|---|
-| [Studies](studies/) | One folder per study: plan, discussion guide, notes, and synthesis |
+| [Studies](studies/) | One folder per study, named by month, for example [2026-11-first-steps](studies/2026-11-first-steps/): README, plan, discussion guide, interview notes, and synthesis |
+| [Insights index](insights/INDEX.md) | Every finding on one page, with its confidence and insight Issue |
+| [Templates](templates/) | Starting points for [interview write-ups](templates/interview-writeup.md) and [study reports](templates/study-report.md) |
 | [Issues](https://github.com/gracevor/grace-sohvi-research-team-demo/issues) | One Issue per study, tasks along the way, and one Issue per published insight |
 | [Project board](https://github.com/users/gracevor/projects/1) | What's in progress across every study, at a glance |
 | [Discussions](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions) | Questions, debate, and feedback on findings before and after we share them |
+| [Labels](https://github.com/gracevor/grace-sohvi-research-team-demo/labels) | Tag Issues and Discussions by type (research request, research write up, awesome insight), status, method, product area, and confidence |
 | Pull requests | Proposed changes to shared documents, reviewed before they become the team version |
 | [docs/](docs/) | Our [research workflow](docs/research-workflow.md) and [participant-data safety](docs/participant-data-safety.md) guide |
 
@@ -19,13 +22,13 @@ Our shared home for user research: study plans, notes, synthesis, and the insigh
 
 Follow our example study, **First Steps**, which asks whether a first-time user can find their next step in a new workspace.
 
-1. **Plan it.** The [study Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/1) links the [plan](studies/first-steps/plan.md) and [discussion guide](studies/first-steps/discussion-guide.md).
-2. **Capture it.** [Session notes](studies/first-steps/notes/p1.md) keep observations and exact quotes separate from interpretation.
-3. **Make sense of it.** The [synthesis](studies/first-steps/synthesis.md) ties every claim back to evidence IDs in the notes, and states its limits.
+1. **Plan it.** The [study Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/1) links the [study overview](studies/2026-11-first-steps/README.md), [plan](studies/2026-11-first-steps/plan.md), and [discussion guide](studies/2026-11-first-steps/discussion-guide.md).
+2. **Capture it.** Interview notes for [P01](studies/2026-11-first-steps/interviews/P01.md) and [P02](studies/2026-11-first-steps/interviews/P02.md) keep observations and exact quotes separate from interpretation.
+3. **Make sense of it.** The [synthesis](studies/2026-11-first-steps/synthesis.md) ties every claim back to evidence IDs in the notes, and states its limits. Each finding gets a line in the [insights index](insights/INDEX.md).
 4. **Share it.** The [insight Issue](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/3) is the published finding, and the [writeup Discussion](https://github.com/gracevor/grace-sohvi-research-team-demo/discussions/4) is where people question it.
 5. **Act on it.** Follow-ups become [task Issues](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/2) on the board.
 
-New study? Open an Issue with the **Research study** template. Ready to share a finding? Use the **Research insight** template.
+Need research? [Open a study request](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/new?template=research-study-request.yml). Ready to share a finding? Use the [research insight form](https://github.com/gracevor/grace-sohvi-research-team-demo/issues/new?template=research-insight.yml). Both forms apply labels automatically.
 
 ## Working with AI
 

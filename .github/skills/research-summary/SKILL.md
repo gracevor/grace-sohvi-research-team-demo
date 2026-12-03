@@ -5,7 +5,7 @@ description: Summarize the existing fictional First Steps research example with 
 
 # Fictional research summary
 
-Use only `studies/first-steps/plan.md`, `studies/first-steps/notes/p1.md`, and `studies/first-steps/synthesis.md`.
+Use only `studies/2026-11-first-steps/plan.md`, `studies/2026-11-first-steps/interviews/P01.md`, `studies/2026-11-first-steps/interviews/P02.md`, and `studies/2026-11-first-steps/synthesis.md`.
 
 Do not open external sources, process recordings, install tools, or connect integrations.
 

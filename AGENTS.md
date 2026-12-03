@@ -12,3 +12,11 @@
 - Review the participant-data safety guide before proposing any data workflow.
 - Do not open a pull request until asked. When asked, keep the change focused and explain what changed.
 
+
+## Where things live
+
+- **Studies:** `studies/YYYY-MM-study-name/`, for example `studies/2026-11-first-steps/`. Each has `README.md`, `plan.md`, `discussion-guide.md`, `interviews/`, and `synthesis.md`.
+- **Frontmatter:** each study `README.md` starts with YAML frontmatter (`title`, `date`, `method`, `product_area`, `status`, `researchers`, `participants`, `fictional`). Each `interviews/P##.md` file has `participant`, `study`, `date`, `method`, `interviewers`, and `fictional`. Keep these fields accurate when editing.
+- **Participant codes:** `P01`, `P02`, and so on. Evidence IDs are `P01-O1` for observations and `P01-Q1` for quotes. Cite them in synthesis and insights.
+- **Insights index:** `insights/INDEX.md` has one line per finding, linked to its synthesis and insight Issue. Add a line whenever a finding is written up.
+- **Templates:** start new files from `templates/interview-writeup.md` and `templates/study-report.md`. New study requests and insights use the issue forms in `.github/ISSUE_TEMPLATE/`.

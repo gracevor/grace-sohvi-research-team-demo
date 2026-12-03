@@ -1,0 +1,74 @@
+name: Research study request
+description: Ask the research team to run a study. We'll follow up to scope it together.
+title: "[Study request] "
+labels: ["research request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for bringing us a question. A few details help us decide whether research is the right tool and how to approach it.
+        **Please don't include participant names, contact details, or other personal data.**
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What do you want to learn?
+      placeholder: Can first-time users tell where to begin a new study and what happens next?
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision it informs
+      description: What will you do differently depending on the answer?
+      placeholder: Whether to add guidance to the New study flow this quarter.
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Audience and participants
+      description: Who should we learn from? Describe roles or segments, not individuals.
+      placeholder: People creating their first study in the workspace.
+    validations:
+      required: true
+  - type: input
+    id: timeline
+    attributes:
+      label: Timeline
+      description: When do you need answers to make the decision?
+      placeholder: Before planning on 2027-01-15
+    validations:
+      required: true
+  - type: textarea
+    id: stakeholders
+    attributes:
+      label: Stakeholders
+      description: Who will use the findings? Add GitHub handles if they should follow along.
+      placeholder: "@product-lead, @design-lead"
+  - type: dropdown
+    id: method
+    attributes:
+      label: Method preference
+      description: Optional. We'll recommend a method when we scope the study.
+      options:
+        - No preference, recommend one
+        - Interviews
+        - Usability testing
+        - Survey
+        - Diary study
+        - Data analysis
+        - Other
+      default: 0
+  - type: textarea
+    id: links
+    attributes:
+      label: Related links
+      description: Prior research, specs, designs, dashboards, or Discussions.
+  - type: checkboxes
+    id: data-safety
+    attributes:
+      label: Participant data
+      options:
+        - label: This request contains no identifiable or sensitive participant data.
+          required: true

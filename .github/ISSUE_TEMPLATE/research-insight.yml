@@ -1,0 +1,66 @@
+name: Research insight
+description: Publish an evidence-linked finding from a study.
+title: "[Insight] "
+labels: ["awesome insight"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One finding per Issue. Link evidence by participant code and evidence ID, for example `P01-Q2`, and quote exact words only.
+        **Never include names, recordings, transcripts, or other identifiable participant data.**
+  - type: textarea
+    id: tldr
+    attributes:
+      label: TL;DR
+      description: The finding in one or two sentences.
+      placeholder: A visible starting button may still leave the next step unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and quotes
+      description: Observations and exact quotes with participant codes and links to the source notes. Include counterevidence.
+      placeholder: |
+        - P01-Q2: "New study sounds right. Will that give me a plan, or just another empty page?"
+        - Counterevidence: P01-O3, the button was found without help.
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Confidence
+      description: How strong is the evidence?
+      options:
+        - Directional (early signal, few sessions)
+        - Moderate (consistent across sessions)
+        - Strong (consistent and corroborated by other evidence)
+    validations:
+      required: true
+  - type: input
+    id: study
+    attributes:
+      label: Study
+      description: Link to the study README or study Issue.
+      placeholder: https://github.com/gracevor/grace-sohvi-research-team-demo/blob/main/studies/2026-11-first-steps/README.md
+    validations:
+      required: true
+  - type: textarea
+    id: next-steps
+    attributes:
+      label: Recommended next steps
+      description: Proposed actions, kept separate from what we observed.
+  - type: textarea
+    id: collaborators
+    attributes:
+      label: Collaborators
+      description: Who worked on this or should weigh in? Use GitHub handles.
+      placeholder: "@gracevor"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before publishing
+      options:
+        - label: Quotes are exact and cite participant codes, not names.
+          required: true
+        - label: I added this finding to insights/INDEX.md.
