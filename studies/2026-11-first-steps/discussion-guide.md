@@ -14,6 +14,8 @@ What do you notice first on this page?
 
 Imagine you want to plan a small study. Where would you begin?
 
+What made you choose that?
+
 ## Understand the next step
 
 What would you expect to happen after choosing that option?
