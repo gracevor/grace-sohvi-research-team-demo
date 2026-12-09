@@ -1,4 +1,6 @@
-# Grace and Sohvi research team
+# Grace and Sohvi research team (fake demo repo)
+
+This entire repo is full of synthetic content meant for demo purposes only, to show how you might structure user research content in GitHub. 
 
 Our shared home for user research: study plans, notes, synthesis, and the insights that come out of them. Everything lives in one place, with history, so anyone on the team can see what we learned, how we know it, and what happens next.
 
